@@ -4,6 +4,15 @@
 
 It helps students understand study materials, ask questions, and practise through interactive multiple-choice quizzes.
 
+## 📸 Application Screenshots
+
+### 💬 Study Chat
+![KnowMate AI Study Chat](knowmate-chat.webp)
+
+### 📝 MCQ Quiz
+![KnowMate AI MCQ Quiz](knowmate-quiz.webp)
+
+
 ## ✨ Features
 
 - 🤖 AI-powered question answering using Gemini
